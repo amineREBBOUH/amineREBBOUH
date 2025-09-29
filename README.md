@@ -10,6 +10,9 @@
 
 - 📫 How to reach me **aminedevelopment@gmail.com**
 
+ - 🌐 Portfolio: [My Portfolio](https://main.dodjas56cfa3.amplifyapp.com/)
+
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>

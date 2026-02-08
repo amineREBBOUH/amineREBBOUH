@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently working on [BimobTech](https://www.bimob.tech/)
 
-- 🌱 I’m currently learning **Swift**
+- 🌱 I’m currently learning **OpenGL**
 
 - 💬 Ask me about **react js**
 

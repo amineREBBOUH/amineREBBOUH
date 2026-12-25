@@ -1,4 +1,6 @@
-<p align="center"><img src="https://portfolio-v2-nu-bice.vercel.app/me.png" alt="Amine Rebbouh, Android and Full Stack developer" width="100%"/></p>
+<p align="center">
+  <img src="https://images.weserv.nl/?url=portfolio-v2-nu-bice.vercel.app/me.png&w=300&h=300&fit=cover&a=top&mask=circle&output=png" alt="Amine Rebbouh" width="150"/>
+</p>
 
 <p align="center">
   <a href="https://main.dodjas56cfa3.amplifyapp.com/"><img src="https://img.shields.io/badge/Portfolio-3ddc84?style=for-the-badge" alt="Portfolio"/></a>

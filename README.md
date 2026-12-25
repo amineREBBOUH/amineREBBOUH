@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://main.dodjas56cfa3.amplifyapp.com/"><img src="https://img.shields.io/badge/Portfolio-3ddc84?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/amine-rebbouh-622b26228/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:aminedevelopment@gmail.com"><img src="https://img.shields.io/badge/Email-58a6ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://portfolio-v2-nu-bice.vercel.app/"><img src="./btn-portfolio.svg" alt="Portfolio" width="150"/></a>
+  <a href="https://www.linkedin.com/in/amine-rebbouh-622b26228/"><img src="./btn-linkedin.svg" alt="LinkedIn" width="150"/></a>
+  <a href="mailto:aminedevelopment@gmail.com"><img src="./btn-email.svg" alt="Email" width="150"/></a>
 </p>
 
 ### About me

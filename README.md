@@ -83,9 +83,3 @@ Jetpack Compose · MVVM · Hilt · Coroutines · Flow · Retrofit · BLE · ARCo
 
 **Languages:** Arabic (native) · French (intermediate) · English (intermediate)
 
-### Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amineREBBOUH/amineREBBOUH/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/amineREBBOUH/amineREBBOUH/output/snake.svg" alt="Snake eating my contribution graph" width="100%"/>
-</picture>
